@@ -34,6 +34,16 @@
 
 技术要点：纯 JavaScript 策略在每次工具调用时判定角色与计划模式，无第三方运行时依赖。
 
+### [snail-chase-runner](https://github.com/Molikailoveu/snail-chase-runner)
+
+[![CI](https://github.com/Molikailoveu/snail-chase-runner/actions/workflows/ci.yml/badge.svg)](https://github.com/Molikailoveu/snail-chase-runner/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/Molikailoveu/snail-chase-runner?display_name=tag&sort=semver)](https://github.com/Molikailoveu/snail-chase-runner/releases)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/Molikailoveu/snail-chase-runner/blob/main/LICENSE)
+
+蜗牛追逐：桌面浏览器上的横板无尽追逐跑酷，主角自动向右奔跑，玩家只用跳跃与下蹲躲避障碍并摆脱不断变大的死亡蜗牛。
+
+技术要点：TypeScript + Vite 构建，规则核心 `GameSession` 为确定性固定步模拟；Canvas 2D 与 Web Audio 程序化生成画面和声音，Vitest 覆盖现行规则。
+
 ## 技术栈 / 关注方向
 
 - **DSH**：多 Agent 协作、本地插件、工具权限边界、Session 投影和侧边栏扩展。
